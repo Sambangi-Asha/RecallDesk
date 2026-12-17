@@ -1,8 +1,28 @@
-# RecallDesk — Memory-Powered Customer Support Agent
+﻿<div align="center">
 
-<kbd>Python 3.13.5</kbd> <kbd>Streamlit 1.68.0</kbd> <kbd>Hindsight</kbd> <kbd>Google Gemini</kbd> <kbd>pandas 3.1.2</kbd>
+# RecallDesk
 
-**She InnovAItes** · Hack With Hyderabad 4.0
+### Memory-Powered Customer Support Agent
+
+**Support that remembers. Conversations that matter.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Hindsight](https://img.shields.io/badge/Hindsight-Persistent_Memory-7C3AED?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google)
+![Band AI](https://img.shields.io/badge/Band_AI-Codex-10B981?style=for-the-badge)
+
+**Team She InnovAItes | Hack With Hyderabad 4.0**
+
+[![Live Demo](https://img.shields.io/badge/Launch-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit)](https://recalldesk-sheinnovaites.streamlit.app)
+
+</div>
+
+---
+
+![RecallDesk Dashboard](screenshots/01_dashboard.png)
+
+---
 
 RecallDesk is a Streamlit prototype for e-commerce support. Select a synthetic customer, ask a question, and compare two Gemini replies side by side. One reply uses that customer’s Hindsight memories. The other skips retrieval. You can inspect the records behind the first reply.
 
@@ -209,3 +229,95 @@ Live generation quality, end-to-end writes against a deployed service and public
 | Screenshot | Add a side-by-side Memory Comparison screenshot using synthetic data. |
 | Live demo | Add the verified read-only deployment link. |
 | Walkthrough video | Add the recorded demo link. |
+
+
+---
+
+## What Makes RecallDesk Different?
+
+- **Persistent Intelligence:** Remembers customer history across interactions.
+- **Customer-Specific Memory:** Maintains separate Hindsight memory banks.
+- **Explainable Responses:** Displays retrieved memories alongside AI responses.
+- **Comparative Demonstration:** Shows the difference between Memory ON and Memory OFF.
+- **Controlled Memory Writes:** Protects public demonstration data from unauthorized modification.
+- **AI-Assisted Development:** Uses Band AI Desktop and Codex for debugging and verification.
+
+## Application Showcase
+
+### Intelligent Customer Support
+
+Personalized responses grounded in retrieved customer memories.
+
+![Customer Support](screenshots/02_customer_support.png)
+
+### Memory ON vs Memory OFF
+
+The same query demonstrates the difference between memory-enabled and stateless responses.
+
+![Memory Comparison](screenshots/memory_on_vs_off.png)
+
+In this sample comparison, Memory ON retrieved 30 memory records, while Memory OFF retrieved zero.
+
+### Read-Only Public Demo
+
+Public visitors can explore existing memories without modifying them.
+
+![Read Only Mode](screenshots/04_read_only_mode.png)
+
+### Historical Support Tickets
+
+Customer-specific complaints, solutions and resolution statuses.
+
+![Ticket History](screenshots/05_ticket_history.png)
+
+### Dataset Analytics
+
+Visualization of 50 synthetic historical support tickets.
+
+![Dataset Analytics](screenshots/06_dataset_analytics.png)
+
+The 78% historical resolution rate represents dataset statistics, not AI accuracy.
+
+## Band AI Development Showcase
+
+### Agent Configuration
+
+![Agent Setup](screenshots/01_Band_AI_Agent_Setup.png)
+
+### Project Analysis Task
+
+![Analysis Task](screenshots/02_Band_AI_Task.png)
+
+### Project Verification
+
+![Verification Results](screenshots/03_Band_AI_Result.png)
+
+### Code Improvements
+
+![Code Improvements](screenshots/04_Band_AI_Code_Improvements.png)
+
+### Security Improvements
+
+![Security Improvements](screenshots/05_Band_AI_Security.png)
+
+---
+
+## Technology Resources
+
+- [Hindsight GitHub](https://github.com/vectorize-io/hindsight)
+- [Hindsight Documentation](https://hindsight.vectorize.io/)
+- [Vectorize](https://vectorize.io/)
+- [Google Gemini](https://ai.google.dev/)
+- [Streamlit](https://streamlit.io/)
+
+---
+
+<div align="center">
+
+**RecallDesk | Team She InnovAItes**
+
+Remember the customer. Understand the context. Improve the experience.
+
+</div>
+
+

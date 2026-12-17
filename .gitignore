@@ -9,3 +9,5 @@ data/import_progress.json
 .streamlit/secrets.toml
 .vscode/
 .DS_Store
+
+README.backup.md
