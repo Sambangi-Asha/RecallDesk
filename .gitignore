@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*_backup.py
+data/import_progress.json
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
